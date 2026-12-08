@@ -9,3 +9,4 @@ Lien direct (utilisé par Metricool) :
 |---|---|---|
 | Jour 1 | 6 déc. 2026 | videos/lumeval-jour1.mp4 |
 | Jour 2 « La lueur verte » | 7 déc. 2026 | videos/lumeval-jour2.mp4 |
+| Jour 3 « L'éclat » | 8 déc. 2026 | videos/lumeval-jour3.mp4 |
